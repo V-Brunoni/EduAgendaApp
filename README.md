@@ -1,0 +1,1 @@
+Aplicativo desenvolvido com base na ideia principal do projeto de TCC EduAgenda, na qual é facilitar o processo da autorregulação da aprendizagem dos acadêmicos da Universidade do Oeste de Santa Catarina.
